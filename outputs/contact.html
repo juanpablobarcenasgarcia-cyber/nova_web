@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Inicia un proyecto con NOVA/FORM.">
+  <title>Contacto — NOVA/FORM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div id="cursor"></div>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="logo" href="index.html">NOVA<i>/</i>FORM</a>
+    <div class="links">
+      <a href="index.html#lab">Lab</a>
+      <a href="index.html#capabilities">Capacidades</a>
+      <a href="index.html#work">Conceptos</a>
+      <a href="contact.html">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <button class="orb" aria-label="Cambiar tema"></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="contact" id="contact">
+      <div class="contact-wrap glass">
+        <div class="eyebrow">07 / Iniciemos una conversación</div>
+        <h2>HAGAMOS ALGO EXTRAORDINARIO.</h2>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">TU NOMBRE</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="email">CORREO ELECTRÓNICO</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="company">EMPRESA</label>
+            <input id="company" name="company" autocomplete="organization">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="type">TIPO DE PROYECTO</label>
+            <select id="type" name="type">
+              <option>Experiencia digital</option>
+              <option>Aplicación web</option>
+              <option>Visualizador 3D de producto</option>
+              <option>Web de marca</option>
+            </select>
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="budget">PRESUPUESTO ESTIMADO</label>
+            <select id="budget" name="budget">
+              <option>Menos de €10k</option>
+              <option>€10k — €25k</option>
+              <option>€25k — €60k</option>
+              <option>€60k+</option>
+            </select>
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="brief">CUÉNTANOS TU IDEA</label>
+            <textarea id="brief" name="brief" required></textarea>
+            <span class="error"></span>
+          </div>
+          <button class="btn primary" type="submit">Guardar consulta ↗</button>
+          <div class="form-status" id="formStatus" aria-live="polite">Aún no hay backend: el borrador se guarda solo en este navegador.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 NOVA/FORM</span>
+    <span>DISEÑADO PARA HOY / CREADO PARA LO QUE SIGUE</span>
+    <a href="index.html">VOLVER AL INICIO ↑</a>
+  </footer>
+
+  <script>
+    const cursor = document.querySelector('#cursor');
+    if (matchMedia('(pointer:fine)').matches) {
+      addEventListener('pointermove', event => {
+        cursor.style.left = `${event.clientX}px`;
+        cursor.style.top = `${event.clientY}px`;
+      });
+    } else cursor.style.display = 'none';
+
+    document.querySelector('.orb').addEventListener('click', () => document.body.classList.toggle('light'));
+    document.querySelector('#contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      let valid = true;
+      ['name', 'email', 'brief'].forEach(id => {
+        const input = document.querySelector(`#${id}`);
+        const error = input.parentElement.querySelector('.error');
+        const message = !input.value.trim() ? 'Este campo es obligatorio.' : id === 'email' && !input.validity.valid ? 'Escribe un correo válido.' : '';
+        error.textContent = message;
+        if (message) valid = false;
+      });
+      if (valid) {
+        localStorage.setItem('nova-form-draft', JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+        document.querySelector('#formStatus').textContent = 'Consulta guardada localmente. Conecta POST /api/inquiries para recibir envíos.';
+        event.currentTarget.reset();
+      }
+    });
+  </script>
+</body>
+</html>

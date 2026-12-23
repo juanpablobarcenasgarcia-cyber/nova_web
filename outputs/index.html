@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="NOVA/FORM — a digital creative studio building what is next.">
+<title>NOVA/FORM — Digital Creative Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="noise">
+</div>
+<div id="cursor">
+</div>
+<div class="page-transition" aria-hidden="true">
+</div>
+<nav class="nav">
+<a class="logo" href="#top">NOVA<i>/</i>FORM</a>
+<div class="links">
+<a href="#lab">Lab</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#work">Concepts</a>
+<a href="contact.html">Contacto</a>
+</div>
+<div class="nav-actions">
+<button class="orb" aria-label="Toggle light theme">
+</button>
+<button class="menu" aria-label="Open navigation">+</button>
+</div>
+</nav>
+<header class="hero" id="top">
+<div class="hero-grid">
+</div>
+<canvas id="gl" aria-label="Obra generativa 3D interactiva">
+</canvas>
+<div class="hero-copy">
+<div class="eyebrow">Estudio digital independiente · 2026</div>
+<h1>CREAMOS<br>
+<span>EXPERIENCIAS</span>
+<br>DIGITALES.</h1>
+<div class="hero-bottom">
+<p>Transformamos ideas ambiciosas en productos, interfaces y experiencias digitales extraordinarias.</p>
+<div class="buttons">
+<a class="btn primary" href="#capabilities">Explorar capacidades ↘</a>
+<a class="btn" href="contact.html">Iniciar un proyecto ↗</a>
+</div>
+</div>
+</div>
+<div class="scroll">DESLIZA PARA ENTRAR</div>
+</header>
+<div class="strip">
+<div>DESIGN × ENGINEERING × MOTION × 3D × AI × DESIGN × ENGINEERING × MOTION × 3D × AI ×</div>
+</div>
+<main>
+<section id="lab">
+<div class="section-top">
+<div>
+<div class="eyebrow">01 / Laboratorio interactivo</div>
+<h2>Un estudio de materia viva.</h2>
+</div>
+<p>Verdaderos objetos WebGL, iluminados y renderizados en tiempo real. Toca, arrastra y cambia la materia.</p>
+</div>
+<div class="lab glass">
+<div class="stage">
+<div class="stage-label eyebrow">NOVA/FORM OBJETO_01</div>
+<canvas id="labcanvas" aria-label="Estudio de material 3D interactivo">
+</canvas>
+<div class="stage-meta">
+<span>ARRASTRA PARA GIRAR</span>
+<span id="fps">WEBGL ACTIVO</span>
+</div>
+</div>
+<div class="controls">
+<div class="control">
+<label>Material / estado del shader</label>
+<div class="materials">
+<button class="chip active" data-mat="chrome">Cromo</button>
+<button class="chip" data-mat="glass">Cristal</button>
+<button class="chip" data-mat="holo">Holográfico</button>
+<button class="chip" data-mat="matte">Mate</button>
+</div>
+</div>
+<div class="control">
+<label>Color del objeto</label>
+<div class="color-picker">
+<input id="objectColor" type="color" value="#8494ff" aria-label="Elegir color del objeto">
+<span id="colorHex">#8494FF</span>
+</div>
+</div>
+<div class="control">
+<label>Intensidad de luz <span id="lightVal">72</span>%</label>
+<input id="light" type="range" min="10" max="100" value="72">
+</div>
+<div class="control">
+<label>Velocidad de movimiento <span id="speedVal">48</span>%</label>
+<input id="speed" type="range" min="0" max="100" value="48">
+</div>
+<p style="font-size:12px;color:var(--muted);line-height:1.6;margin:0">Adaptación de GPU activa: una escena procedural ligera sustituye assets pesados en dispositivos de menor capacidad.</p>
+</div>
+</div>
+</section>
+<section id="capabilities">
+<div class="section-top">
+<div>
+<div class="eyebrow">02 / Lo que creamos</div>
+<h2>Sistemas hechos para sentirse.</h2>
+</div>
+<p>Diseño, tecnología y narrativa alineados en una sola experiencia.</p>
+</div>
+<div class="cap-grid" id="caps">
+</div>
+</section>
+<section class="playground">
+<div class="section-top">
+<div>
+<div class="eyebrow">03 / Zona de pruebas</div>
+<h2>Haz que la interfaz responda.</h2>
+</div>
+<p>Controles reales para probar comportamiento, tono y contraste.</p>
+</div>
+<div class="play-grid">
+<div class="panel glass">
+<div class="eyebrow">Sistema visual</div>
+<div class="theme-demo">
+<span>
+</span>
+<span>
+</span>
+<span>
+</span>
+<span>
+</span>
+</div>
+<div class="toggle">
+<span>Cambiar modo ambiental</span>
+<button class="switch" aria-label="Cambiar tema">
+</button>
+</div>
+</div>
+<div class="panel glass">
+<div class="eyebrow">Comparador de interfaz</div>
+<div class="compare">
+<article>
+<b>01 / ANTES</b>
+<h4>Útil.</h4>
+<small>Estructura sin emoción.</small>
+</article>
+<div class="after">
+<article>
+<b>02 / DESPUÉS</b>
+<h4>Inolvidable.</h4>
+<small>Claridad con impulso.</small>
+</article>
+</div>
+<div class="compare-handle">
+</div>
+<input id="compare" type="range" min="5" max="95" value="52" aria-label="Comparar interfaces">
+</div>
+<div class="toggle">
+<span>Arrastra para comparar estados</span>
+<span class="num">EN VIVO</span>
+</div>
+</div>
+</div>
+</section>
+<section class="portfolio" id="work">
+<div class="section-top">
+<div>
+<div class="eyebrow">04 / Conceptos seleccionados</div>
+<h2>Construidos desde una mirada propia.</h2>
+</div>
+<p>Demostraciones conceptuales. Nunca se presentan como trabajo de clientes.</p>
+</div>
+<div class="projects" id="projects">
+</div>
+</section>
+<section class="about">
+<div>
+<div class="eyebrow">05 / Nuestra perspectiva</div>
+<h2>NO SOLO HACEMOS WEBS. CONSTRUIMOS LO QUE SIGUE.</h2>
+</div>
+<aside>Somos un estudio para marcas y equipos que entienden que su presencia digital puede ser una ventaja competitiva. Unimos estrategia, diseño y código desde el primer día, para que cada decisión visual tenga una razón técnica — y cada sistema técnico tenga alma.</aside>
+<div class="principles">
+<div class="principle">
+<div class="num">01</div>
+<h3>Curiosidad antes que convención.</h3>
+</div>
+<div class="principle">
+<div class="num">02</div>
+<h3>Los detalles transmiten emoción.</h3>
+</div>
+<div class="principle">
+<div class="num">03</div>
+<h3>La tecnología sirve a la historia.</h3>
+</div>
+</div>
+</section>
+<section>
+<div class="section-top">
+<div>
+<div class="eyebrow">06 / Trabajemos juntos</div>
+<h2>De la primera señal al impulso.</h2>
+</div>
+</div>
+<div class="process-line" id="process">
+</div>
+</section>
+</main>
+<footer class="footer">
+<span>© 2026 NOVA/FORM</span>
+<span>DISEÑADO PARA HOY / CREADO PARA LO QUE SIGUE</span>
+<a href="#top">VOLVER ARRIBA ↑</a>
+</footer>
+<script>
+const caps=[['01','WEB DEVELOPMENT','Plataformas, e-commerce y sitios que mueven negocio.','↗'],['02','3D WEB EXPERIENCES','Configuradores y espacios inmersivos en tiempo real.','◌'],['03','CREATIVE DEVELOPMENT','Scroll storytelling, movimiento y momentos inesperados.','✦'],['04','UI/UX DESIGN','Sistemas claros que hacen que lo complejo se sienta obvio.','⊞'],['05','E-COMMERCE','Retail digital diseñado para descubrir y convertir.','⌁'],['06','WEB APPLICATIONS','Herramientas SaaS y dashboards hechos alrededor de las personas.','▣'],['07','AI INTEGRATION','Flujos más inteligentes y útiles, no simples trucos.','◈'],['08','BRAND EXPERIENCE','Identidad digital que se reconoce antes de explicarse.','◒']];
+document.querySelector('#caps').innerHTML=caps.map(x=>`<article class="cap"><div class="num">${x[0]}</div><div class="glyph">${x[3]}</div><h3>${x[1]}</h3><p>${x[2]}</p></article>`).join('');
+const projects=[['AERIS','E-COMMERCE PREMIUM','Una boutique espacial para objetos cotidianos.','linear-gradient(135deg,#bea988,#786355 45%,#1d1b1b)'],['DOMA','INMOBILIARIA','Arquitectura editorial para lugares con carácter.','radial-gradient(circle at 70% 30%,#ebd29f,transparent 20%),linear-gradient(135deg,#474239,#a49a84)'],['RELAY','PLATAFORMA TECNOLÓGICA','Una identidad de producto que deja ver el sistema.','linear-gradient(135deg,#1c2351,#26266e 45%,#f08bba)'],['ORBIT/01','PÁGINA DE PRODUCTO 3D','Un estudio táctil para una pieza de ingeniería.','radial-gradient(circle at 50% 35%,#c4d7e9,transparent 15%),linear-gradient(140deg,#151921,#728397)'],['NORTH','MODA','Ritmo tipográfico para una colección en movimiento.','linear-gradient(125deg,#e7e0d8,#8b746d 45%,#322b2b)'],['PULSE','APLICACIÓN INTERACTIVA','Datos que encuentran su propia coreografía.','radial-gradient(circle at 45% 50%,#ea57a3,transparent 18%),#141229']];
+document.querySelector('#projects').innerHTML=projects.map(p=>`<article class="project cursor-shift" style="--bg:${p[3]}"><span class="tag">CONCEPTO / ${p[1]}</span><h3>${p[0]}</h3><p>${p[2]}</p></article>`).join('');
+const steps=[['01','DISCOVERY','Entendemos idea, audiencia y oportunidad.'],['02','STRATEGY','Definimos el sistema que importa.'],['03','DESIGN','Damos forma a una dirección propia.'],['04','DEVELOPMENT','Construimos cada interacción con rigor.'],['05','LAUNCH','Publicamos, medimos y afinamos.'],['06','EVOLUTION','La experiencia sigue creciendo.']];
+document.querySelector('#process').innerHTML=steps.map(s=>`<article class="step"><div class="num">${s[0]}</div><i class="dot"></i><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
+let cur=document.querySelector('#cursor');
+if(matchMedia('(pointer:fine)').matches) {
+  addEventListener('pointermove',e=> {
+    cur.style.left=e.clientX+'px';
+    cur.style.top=e.clientY+'px'
+  });
+  document.querySelectorAll('a,button,input').forEach(x=>x.addEventListener('pointerenter',()=> {
+    cur.style.width='32px';
+    cur.style.height='32px';
+    cur.style.background='#fff'
+  }));
+  document.querySelectorAll('a,button,input').forEach(x=>x.addEventListener('pointerleave',()=> {
+    cur.style.width='13px';
+    cur.style.height='13px';
+    cur.style.background='transparent'
+  }))
+}
+else cur.style.display='none';
+function toggleTheme() {
+  document.body.classList.toggle('light')
+}
+document.querySelector('.orb').onclick=toggleTheme;
+document.querySelector('.switch').onclick=toggleTheme;
+document.querySelector('.menu').onclick=()=>document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex';
+const comp=document.querySelector('#compare'),after=document.querySelector('.after'),handle=document.querySelector('.compare-handle');
+comp.oninput=()=> {
+  after.style.width=comp.value+'%';
+  handle.style.left=comp.value+'%'
+};
+// Animaciones narrativas activadas durante el scroll, respetando la preferencia del sistema.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.section-top,.lab,.cap,.panel,.project,.about,.principle,.step,.contact-wrap').forEach((el,i)=> {
+    el.classList.add('reveal');
+    el.style.transitionDelay=(i%5)*55+'ms'
+  });
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=> {
+    if(e.isIntersecting) {
+      e.target.classList.add('in');
+      observer.unobserve(e.target)
+    }
+  }), {
+    threshold:.12
+  });
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  document.querySelectorAll('.project').forEach(card=>card.addEventListener('pointermove',e=> {
+    let r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(700px) rotateX(${y*-5}deg) rotateY(${x*7}deg) translateY(-5px)`
+  }));
+  document.querySelectorAll('.project').forEach(card=>card.addEventListener('pointerleave',()=>card.style.transform=''))
+}
+// Parallax de lectura: el hero se retira y los brillos acompañan el avance.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const hero=document.querySelector('.hero');
+  const heroCopy=document.querySelector('.hero-copy');
+  const heroCanvas=document.querySelector('#gl');
+  const strip=document.querySelector('.strip');
+  addEventListener('scroll',()=> {
+    const progress=Math.min(scrollY / Math.max(innerHeight,1),1);
+    heroCopy.style.transform=`translateY(${progress * -90}px)`;
+    heroCopy.style.opacity=String(1-progress*.8);
+    heroCanvas.style.transform=`scale(${1+progress*.1}) translateY(${progress * 70}px)`;
+    heroCanvas.style.opacity=String(1-progress*.45);
+    strip.style.transform=`translateX(${progress * -35}px)`;
+    document.documentElement.style.setProperty('--scroll-glow',`${progress * 18}%`);
+  },{passive:true});
+}
+const colorInput=document.querySelector('#objectColor'),colorHex=document.querySelector('#colorHex');
+colorInput.oninput=()=> {
+  colorHex.textContent=colorInput.value.toUpperCase();
+  let hex=colorInput.value.slice(1),n=parseInt(hex,16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;
+  let hue=Math.round(Math.atan2(Math.sqrt(3)*(g-b),2*r-g-b)*180/Math.PI);
+  document.querySelector('#labcanvas').style.filter=`hue-rotate(${hue-230}deg) saturate(1.35)`;
+  document.querySelector('.stage').style.background=`radial-gradient(circle at 55% 45%,${colorInput.value}66 0,transparent 32%),#0b0b10`
+};
+// Comparador: ambos estados tienen una capa completa y el deslizador llega a los extremos.
+const compareRoot=document.querySelector('.compare');
+compareRoot.innerHTML='<article class="before"><b>01 / ANTES</b><h4>Útil.</h4><small>Estructura sin emoción.</small></article><div class="after"><article><b>02 / DESPUÉS</b><h4>Inolvidable.</h4><small>Claridad con impulso.</small></article></div><div class="compare-handle"></div><input type="range" min="0" max="100" value="52" aria-label="Comparar interfaces">';
+const fixedCompare=compareRoot.querySelector('input'),fixedAfter=compareRoot.querySelector('.after'),fixedHandle=compareRoot.querySelector('.compare-handle');
+fixedCompare.oninput=()=> {
+  fixedAfter.style.width=fixedCompare.value+'%';
+  fixedHandle.style.left=fixedCompare.value+'%'
+};
+// El color del objeto se convierte en el acento del sistema y en la luz de su escena.
+function syncAccent() {
+  let c=colorInput.value;
+  document.documentElement.style.setProperty('--accent',c);
+  document.documentElement.style.setProperty('--accent2',c);
+  document.documentElement.style.setProperty('--lab-color',c);
+  document.querySelector('.stage').style.background='';
+  document.querySelector('.contact-wrap')?.style.setProperty('box-shadow',`inset 0 1px rgba(255,255,255,.3),0 16px 65px ${c}33`)
+}
+colorInput.addEventListener('input',syncAccent);
+syncAccent();
+// Minimal WebGL shader renderer: procedural metaball-like object, no image fallback.
+function setupGL(canvas,lab=false) {
+  let gl=canvas.getContext('webgl', {
+    antialias:true,alpha:true
+  });
+  if(!gl)return;
+  let vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  let fs=`precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;uniform float light;uniform float mat;void main(){vec2 u=(gl_FragCoord.xy-.5*r)/min(r.x,r.y);float d=length(u);float a=atan(u.y,u.x);float w=sin(a*7.+t*.7)+sin(a*3.-t*.45);float shape=.38+.045*w+.02*sin(d*25.-t*2.);float edge=smoothstep(shape,shape-.018,d);vec3 bg=vec3(.01,.012,.025);vec3 n=normalize(vec3(u*2.,sqrt(max(.001,1.-d*d*3.))));vec3 l=normalize(vec3(.5+m.x*.35,.7+m.y*.2,1.));float spec=pow(max(dot(reflect(-l,n),vec3(0.,0.,1.)),0.),22.);vec3 c=mix(vec3(.18,.26,.5),vec3(.75,.82,1.),n.y*.5+.5);if(mat>1.5)c=vec3(.45+.4*sin(t+a*3.),.15+.5*cos(t*.7-a),.8);if(mat>.5&&mat<1.5)c=vec3(.55,.72,.9)*(.4+spec*1.8);if(mat>2.5)c=vec3(.25,.28,.36)+spec*.35;c*=light;vec3 col=mix(bg,c+spec,edge);gl_FragColor=vec4(col,1.);}`;
+  function sh(type,src) {
+    let s=gl.createShader(type);
+    gl.shaderSource(s,src);
+    gl.compileShader(s);
+    return s
+  }
+  let p=gl.createProgram();
+  gl.attachShader(p,sh(gl.VERTEX_SHADER,vs));
+  gl.attachShader(p,sh(gl.FRAGMENT_SHADER,fs));
+  gl.linkProgram(p);
+  gl.useProgram(p);
+  let b=gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,b);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  let loc=gl.getAttribLocation(p,'p');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  let mouse=[0,0],drag=0,mat=0,light=lab?.72:1,speed=lab?.48:45;
+  canvas.onpointermove=e=> {
+    let q=canvas.getBoundingClientRect();
+    if(!lab||drag)mouse=[(e.clientX-q.left)/q.width*2-1,1-(e.clientY-q.top)/q.height*2]
+  };
+  canvas.onpointerdown=()=>drag=1;
+  onpointerup=()=>drag=0;
+  if(lab) {
+    document.querySelectorAll('.chip').forEach((x,i)=>x.onclick=()=> {
+      document.querySelectorAll('.chip').forEach(q=>q.classList.remove('active'));
+      x.classList.add('active');
+      mat=i
+    });
+    lightInput.oninput=()=> {
+      light=lightInput.value/100;
+      lightVal.textContent=lightInput.value
+    };
+    speedInput.oninput=()=> {
+      speed=speedInput.value;
+      speedVal.textContent=speed
+    }
+  }
+  function render(now) {
+    let w=canvas.clientWidth,h=canvas.clientHeight;
+    if(canvas.width!==w*devicePixelRatio) {
+      canvas.width=w*devicePixelRatio;
+      canvas.height=h*devicePixelRatio;
+      gl.viewport(0,0,canvas.width,canvas.height)
+    }
+    gl.uniform2f(gl.getUniformLocation(p,'r'),canvas.width,canvas.height);
+    gl.uniform1f(gl.getUniformLocation(p,'t'),now*.001*(speed/50));
+    gl.uniform2f(gl.getUniformLocation(p,'m'),mouse[0],mouse[1]);
+    gl.uniform1f(gl.getUniformLocation(p,'light'),light);
+    gl.uniform1f(gl.getUniformLocation(p,'mat'),mat);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+    requestAnimationFrame(render)
+  }
+  requestAnimationFrame(render)
+}
+const lightInput=document.querySelector('#light'),speedInput=document.querySelector('#speed'),lightVal=document.querySelector('#lightVal'),speedVal=document.querySelector('#speedVal');
+setupGL(document.querySelector('#gl'));
+setupGL(document.querySelector('#labcanvas'),true);
+// Transición entre secciones: no es una navegación falsa, acompaña el desplazamiento real.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const veil=document.querySelector('.page-transition');
+  document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=> {
+    const target=document.querySelector(link.getAttribute('href'));
+    if(!target)return;
+    event.preventDefault();
+    veil.className='page-transition enter';
+    setTimeout(()=> {
+      target.scrollIntoView( {
+        behavior:'smooth',block:'start'
+      });
+      veil.className='page-transition leave'
+    },250);
+    setTimeout(()=>veil.className='page-transition',700)
+  }))
+}
+</script>
+</body>
+</html>
